@@ -1,0 +1,10 @@
+{
+  "description": "Jelajahi produk, simulasikan virtual try-on kacamata, lalu lanjutkan ke keranjang dan checkout dalam prototipe e-commerce untuk presentasi kebutuhan sistem.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
